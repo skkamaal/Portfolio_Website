@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaik Kamaal — Portfolio</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Shaik Kamaal — Developer from Nellore. Python, JavaScript, Node.js, REST APIs, SQL, Flask, PostgreSQL, MongoDB." />
+  <link rel="canonical" href="https://your-domain.com/" />
+
+  <!-- Social (Open Graph / Twitter) -->
+  <meta property="og:title" content="Shaik Kamaal — Portfolio" />
+  <meta property="og:description" content="Projects, skills, and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="Profile.jpg" />
+  <meta property="og:url" content="https://your-domain.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <nav class="nav" aria-label="Primary">
+      <div class="brand">Shaik Kamaal</div>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="btn ghost" href="Resume.pdf" download>⬇️ Resume</a>
+        <button id="theme-toggle" aria-pressed="false">Dark Mode</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <!-- HERO -->
+    <section id="home" class="section hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Build. Learn. Ship.</h1>
+        <p class="sub">I turn ideas into fast, accessible web apps.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="Profile.jpg" alt="Shaik Kamaal" class="profile-pic" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>Hello! I'm <strong>Shaik Kamaal</strong> from Nellore. I work with Python, JavaScript, and Node.js — turning ideas into projects and challenges into learning.</p>
+      <p>Interested in REST APIs, backend engineering, and database design. Open to internships and freelance work.</p>
+    </section>
+
+    <!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="project-item">
+    <h3>Contact Management Web App 
+      <span class="tech">| Node.js, PostgreSQL, HTML, CSS</span>
+    </h3>
+    <ul class="tick-list">
+      <li>Developed a full-stack web application to store, manage, and search contacts with CRUD functionality.</li>
+      <li>Used Node.js and Express for the backend, PostgreSQL for persistent data storage, and a clean HTML/CSS interface for user interaction.</li>
+      <li>Implemented input validation and modularized code for scalability and maintainability.</li>
+    </ul>
+  </div>
+
+  <div class="project-item">
+    <h3>Personal Portfolio Website 
+      <span class="tech">| HTML, CSS, JavaScript</span>
+    </h3>
+    <ul class="tick-list">
+      <li>Designed and built a responsive personal portfolio website to showcase projects, skills, and contact details.</li>
+      <li>Implemented smooth navigation, interactive elements, and responsive layouts to ensure usability across devices.</li>
+      <li>Optimized page load time and accessibility using modern web standards.</li>
+    </ul>
+  </div>
+
+</section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+        <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Node.js</span>
+        <span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <div class="time">2021 – 2024</div>
+          <div class="event"><strong>Sri. Y.K.R. & K. Govt. Degree College</strong></div>
+          <div class="event"><strong></strong>Bachelor of Commerce (Computers)</div>
+        </li>
+      </ul>
+    </section>
+
+  <!-- EXPERIENCE (added after Education) -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li>
+          <div class="time">Sept. 2025 – Present</div>
+          <div class="event"><strong>Codegnan</strong></div>
+          <div class="event"><em>Python Full Stack Trainee</em></div>
+          <ul class="tick-list">
+            <li>Undergoing hands-on training in Python Full Stack Development.</li>
+            <li>Learning Core Python, Flask, REST APIs, and ORM frameworks.</li>
+            <li>Working with frontend technologies like HTML, CSS, JavaScript, React.js, and MySQL.</li>
+            <li>Building real-world projects focused on backend integration, database connectivity, and deployment workflows.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="time">Jan. 2023 – Dec. 2023</div>
+          <div class="event"><strong>SB Home Interiors</strong></div>
+          <div class="event"><em>Excel Administrator</em></div>
+          <ul class="tick-list">
+            <li>Managed and organized large datasets with accuracy and consistency.</li>
+            <li>Automated daily and monthly reports using advanced Excel formulas and Pivot Tables.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:skkamaal24@gmail.com">skkamaal24@gmail.com</a></p>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label> Name
+          <input name="name" required autocomplete="name" />
+        </label>
+        <label> Email
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label> Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> Shaik Kamaal — Built with ❤️</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
